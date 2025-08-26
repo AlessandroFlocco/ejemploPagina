@@ -1,0 +1,42 @@
+body{
+text-align: center;
+
+}
+
+
+h1{
+
+background-color: blue;
+
+}
+
+h2{
+
+    color: hsl(252, 60%, 50%);
+background-color: lightskyblue;
+
+}
+
+h3{
+ color: hsl(252, 77%, 60%);
+    text-decoration: underline;
+
+}
+
+p{
+
+background-color: hsl(204, 70%, 88%);
+
+}
+
+#siguenos{
+    color: white;
+    background-color: blue;
+}
+
+#autores{
+
+    color: red;
+    background-color: hsl(336, 96%, 91%);
+
+}
